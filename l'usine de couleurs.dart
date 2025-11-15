@@ -8,3 +8,11 @@ class couleur {
     print('Couleur : ($r, $g, $b)');
   }
 }
+void main() {
+  var couleur1 = couleur.rouge();
+  var couleur2 = couleur.vert();
+  var couleur3 = couleur.bleu();
+  couleur1.afficherCouleur();
+  couleur2.afficherCouleur();
+  couleur3.afficherCouleur();
+}
