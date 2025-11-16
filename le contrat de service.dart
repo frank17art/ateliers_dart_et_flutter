@@ -12,3 +12,13 @@ class ServeurAPI implements Connectable {
     print("ServeurAPI : Deconnexion reussie");
   }
 }
+class BaseDeDonnees implements Connectable {
+  @override
+  void connecter(String utilisateur) {
+    print("BaseDeDonnees : Connexion etablie pour $utilisateur");
+  }
+  @override
+  void deconnecter() {
+    print("BaseDeDonnees : Deconnexion reussie");
+  }
+}
