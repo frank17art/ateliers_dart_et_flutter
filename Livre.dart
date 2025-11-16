@@ -14,6 +14,13 @@ class Livre{
     print('Total de livres  : $totalLivres');
   }
 }
+class Roman extends Livre {
+  String genre;
+  Roman(String titre, String auteur, this.genre) : super(titre, pages);
+  @override
+  void afficherInfos() {
+    print("Titre '$titre' Auteur $auteur Genre $genre");
+}
 void main(){
   var livre1 = Livre('1984', 'George Orwell');
   var livre2 = Livre('Le Petit Prince', 'Antoine de Saint-Exupéry');
