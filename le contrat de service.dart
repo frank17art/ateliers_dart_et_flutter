@@ -22,3 +22,14 @@ class BaseDeDonnees implements Connectable {
     print("BaseDeDonnees : Deconnexion reussie");
   }
 }
+void main(){
+  var serveur = ServeurAPI();
+  var baseDeDonnees = BaseDeDonnees();
+  List<Connectable> services = [];
+  services.add(serveur);
+  services.add(baseDeDonnees);
+  for (var service in services) {
+    service.connecter("Admin");
+    service.deconnecter();
+  }
+}
